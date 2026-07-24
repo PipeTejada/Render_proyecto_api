@@ -16,8 +16,7 @@ app.add_middleware(
 )
 
 
-# client = MongoClient(MONGO_URI)
-client = MongoClient("mongodb://ISIS2304A12202619:BfU5RB3Gskvm@157.253.236.88:8087/")
+client = MongoClient(os.environ["MONGO_URI"])
 
 db = client["dannalpes"]
 
